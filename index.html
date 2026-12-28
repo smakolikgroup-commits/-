@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Плитка Ас — Професійне укладання плитки та керамограніту</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">Плитка <span>Ас</span></a>
+            <nav class="nav" id="nav-menu">
+                <a href="#advantages" class="nav__link">Переваги</a>
+                <a href="#portfolio" class="nav__link">Мої роботи</a>
+                <a href="#calculator" class="nav__link">Калькулятор</a>
+                <a href="#order" class="nav__link">Контакти</a>
+            </nav>
+            <a href="#order" class="btn btn--primary">Замовити замір</a>
+            <button class="burger" id="burger-btn" aria-label="Меню">☰</button>
+        </div>
+    </header>
+
+    <!-- Перший екран -->
+    <section class="hero">
+        <div class="container hero__grid">
+            <div class="hero__content">
+                <span class="badge">Досвід роботи 9+ років • Київ та область</span>
+                <h1 class="hero__title">Ідеальне укладання плитки та керамограніту під ключ</h1>
+                <p class="hero__subtitle">Працюю з великим форматом, роблю ювелірний запил кутів під 45° без сколів та здаю об'єкти точно в обумовлений термін.</p>
+                <div class="hero__actions">
+                    <a href="#calculator" class="btn btn--primary">Розрахувати вартість</a>
+                    <a href="#portfolio" class="btn btn--outline">Дивитись портфоліо</a>
+                </div>
+            </div>
+            <div class="hero__stats">
+                <div class="stat-card">
+                    <strong>140+</strong>
+                    <span>зданих ванних кімнат та санвузлів</span>
+                </div>
+                <div class="stat-card">
+                    <strong>2 роки</strong>
+                    <span>офіційна гарантія на виконані роботи</span>
+                </div>
+                <div class="stat-card">
+                    <strong>0 грн</strong>
+                    <span>виїзд на об'єкт, замір та складання кошторису</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Переваги -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2 class="section-title">Чому замовники обирають «Плитка Ас»</h2>
+            <div class="advantages__grid">
+                <div class="adv-card">
+                    <h3>Професійний інструмент</h3>
+                    <p>Використовую плиткорізи з водяним охолодженням, системи вирівнювання СВП та будівельні пилососи — мінімум пилу в квартирі.</p>
+                </div>
+                <div class="adv-card">
+                    <h3>Ювелірний запил під 45°</h3>
+                    <p>Акуратні зовнішні кути з заповненням епоксидною затиркою в колір плитки замість дешевих пластикових кутників.</p>
+                </div>
+                <div class="adv-card">
+                    <h3>Фіксований кошторис</h3>
+                    <p>Ціна за квадратний метр та додаткові роботи фіксується до початку ремонту і не зростає в процесі.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфоліо з фільтрацією -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Виконані об'єкти</h2>
+            
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">Усі роботи</button>
+                <button class="filter-btn" data-filter="bathroom">Ванні кімнати</button>
+                <button class="filter-btn" data-filter="kitchen">Кухні та фартухи</button>
+                <button class="filter-btn" data-filter="floor">Підлога та великий формат</button>
+            </div>
+
+            <div class="portfolio__grid">
+                <div class="work-card" data-category="bathroom">
+                    <div class="work-card__img">
+                        <img src="img/work1.jpg" alt="Облицювання ванної кімнати керамогранітом">
+                    </div>
+                    <div class="work-card__body">
+                        <span class="work-tag">Ванна кімната</span>
+                        <h3>ЖК «Файна Таун» — Санвузол 6.5 м²</h3>
+                        <p>Керамограніт під мармур 120×60 см, прихований люк під плитку, запил кутів під 45°.</p>
+                    </div>
+                </div>
+
+                <div class="work-card" data-category="kitchen">
+                    <div class="work-card__img">
+                        <img src="img/work2.jpg" alt="Кухонний фартух з плитки">
+                    </div>
+                    <div class="work-card__body">
+                        <span class="work-tag">Кухня</span>
+                        <h3>Кухонний фартух «Ялинка»</h3>
+                        <p>Укладання дрібноформатної плитки, епоксидна затирка, вирізи під розетки.</p>
+                    </div>
+                </div>
+
+                <div class="work-card" data-category="floor">
+                    <div class="work-card__img">
+                        <img src="img/work3.jpg" alt="Укладання плитки на підлогу">
+                    </div>
+                    <div class="work-card__body">
+                        <span class="work-tag">Підлога</span>
+                        <h3>Приватний будинок — Тепла підлога 48 м²</h3>
+                        <p>Безпорогове укладання керамограніту під дерево по всьому першому поверху.</p>
+                    </div>
+                </div>
+
+                <div class="work-card" data-category="bathroom">
+                    <div class="work-card__img">
+                        <img src="img/work4.jpg" alt="Душовий піддон з трапом">
+                    </div>
+                    <div class="work-card__body">
+                        <span class="work-tag">Ванна кімната</span>
+                        <h3>ЖК «Республіка» — Душова кабіна</h3>
+                        <p>Формування душового піддону в будівельному виконанні з прихованим щілинним трапом.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Інтерактивний калькулятор вартості -->
+    <section class="calc-section" id="calculator">
+        <div class="container">
+            <h2 class="section-title">Онлайн-калькулятор вартості</h2>
+            <div class="calc-box">
+                <div class="calc-controls">
+                    <div class="calc-group">
+                        <label for="tile-type">1. Оберіть тип плитки:</label>
+                        <select id="tile-type">
+                            <option value="650">Керамічна плитка (стандарт) — 650 ₴/м²</option>
+                            <option value="800" selected>Керамограніт (60×60, 120×60) — 800 ₴/м²</option>
+                            <option value="1100">Великоформатна плитка (від 120×120) — 1100 ₴/м²</option>
+                            <option value="950">Мозаїка або дрібний формат — 950 ₴/м²</option>
+                        </select>
+                    </div>
+
+                    <div class="calc-group">
+                        <label for="area-input">2. Площа поверхні (м²): <strong id="area-value">15 м²</strong></label>
+                        <input type="range" id="area-input" min="1" max="100" value="15">
+                    </div>
+
+                    <div class="calc-group">
+                        <label for="miter-input">3. Запил зовнішніх кутів під 45° (метрів погонних): <strong id="miter-value">4 м.п.</strong></label>
+                        <input type="range" id="miter-input" min="0" max="30" value="4">
+                    </div>
+
+                    <div class="calc-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="epoxy-grout">
+                            <span>Епоксидна затирка швів (+200 ₴/м²)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="demolition">
+                            <span>Демонтаж старої плитки (+180 ₴/м²)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="hydro-iso">
+                            <span>Гідроізоляція мокрих зон (+150 ₴/м²)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="calc-result">
+                    <span class="calc-result__label">Орієнтовна вартість робіт:</span>
+                    <div class="calc-result__price" id="total-price">13 800 ₴</div>
+                    <p class="calc-result__note">* Точний кошторис фіксується після безкоштовного огляду об'єкта та перевірки рівності стін.</p>
+                    <a href="#order" class="btn btn--primary calc-btn" id="transfer-calc-btn">Зафіксувати розрахунок та викликати майстра</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма заявки -->
+    <section class="order" id="order">
+        <div class="container order__box">
+            <div class="order__info">
+                <h2>Потрібен точний розрахунок вартості?</h2>
+                <p>Залиште номер телефону — я зателефоную протягом 15 хвилин, проконсультую щодо матеріалів та домовимось про безкоштовний замір.</p>
+                <p class="order__phone">📞 +38 (093) 837-90-85 (Viber / Telegram)</p>
+            </div>
+            <form class="order__form" id="measure-form">
+                <input type="text" name="website" tabindex="-1" autocomplete="off" style="position: absolute; left: -9999px; opacity: 0;">
+                <input type="text" name="name" placeholder="Ваше ім'я" minlength="2" maxlength="50" autocomplete="name" required>
+                <input type="tel" name="phone" placeholder="+38 (0__) ___-__-__" minlength="10" maxlength="20" autocomplete="tel" required>
+                <input type="text" name="details" id="order-details" maxlength="250" placeholder="Деталі замовлення (напр. ванна 15 м²)">
+                <button type="submit" class="btn btn--primary">Викликати майстра на замір</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Підвал -->
+    <footer class="footer">
+        <div class="container footer__content">
+            <a href="#" class="logo">Плитка <span>Ас</span></a>
+            <p>© 2026 Приватний майстер-плиточник. Усі роботи виконую особисто без посередників.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
